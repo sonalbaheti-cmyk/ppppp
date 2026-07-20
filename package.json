@@ -1,0 +1,6 @@
+{
+  "name": "kwikengage-webhook",
+  "version": "1.0.0",
+  "description": "Webhook endpoints to receive KwikEngage incoming message and delivery status events",
+  "private": true
+}
